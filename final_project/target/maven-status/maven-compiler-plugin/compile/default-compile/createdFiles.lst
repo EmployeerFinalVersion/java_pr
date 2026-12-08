@@ -1,0 +1,17 @@
+ru\urfu\student\credit\model\BankOffer.class
+ru\urfu\student\credit\exception\InvalidInputException.class
+ru\urfu\student\credit\model\MortgageLoan.class
+ru\urfu\student\credit\ui\ConsoleMenu.class
+ru\urfu\student\credit\model\Loan.class
+ru\urfu\student\credit\model\MortgageProgram.class
+ru\urfu\student\credit\service\LoanService.class
+ru\urfu\student\credit\model\ConsumerLoan.class
+ru\urfu\student\credit\service\OfferService.class
+ru\urfu\student\credit\app\Main.class
+ru\urfu\student\credit\model\MortgageLoan$1.class
+ru\urfu\student\credit\storage\OfferStorageService.class
+ru\urfu\student\credit\exception\LoanCalculationException.class
+ru\urfu\student\credit\service\LoanComparisonService.class
+ru\urfu\student\credit\ui\ConsoleInput.class
+ru\urfu\student\credit\storage\OfferStorageService$1.class
+ru\urfu\student\credit\exception\InvalidLoanException.class
