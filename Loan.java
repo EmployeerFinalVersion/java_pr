@@ -6,7 +6,7 @@ package com.mycompany.main;
 
 import java.util.Objects;
 
-public abstract class Loan {
+public abstract class Loan implements Comparable<Loan> {
     private double amount; // сумма кредита
     private double annualRate; // годовая ставка %
     private int months; // срок (в месяцах)
@@ -56,6 +56,14 @@ public abstract class Loan {
         return (calculateMonthlyPayment() * months) - amount;
     }
 
+    @Override
+    public int compareTo(Loan other) {
+        return Double.compare(
+            this.calculateOverpayment(),
+            other.calculateOverpayment()
+        );
+    }
+    
     @Override
     public String toString() {
         return String.format("Сумма: %.2f руб., Ставка: %.2f%%, Срок: %d мес.",
